@@ -1,0 +1,27 @@
+.container {
+    margin: 0 auto;
+}
+
+.filtresMenu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8vh;
+}
+
+.filtresMenu p {
+    font-weight: bold;
+    font-size: 21px;
+}
+
+.filtres {
+    display: flex;
+    gap: 6vh;
+}
+
+.cartes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5em 2em;
+    margin: 8vh 0;
+}
